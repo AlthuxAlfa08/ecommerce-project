@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.product {
+    border: 1px solid #ccc;
+    background: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    width: 200px;
+}
+.cart-link {
+    display: block;
+    margin-top: 20px;
+    color: white;
+    background: #007bff;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}

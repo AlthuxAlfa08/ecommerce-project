@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome to Althaf's E-Commerce Store</h1>
+    <div class="products">
+        {% for p in products %}
+        <div class="product">
+            <h3>{{ p.name }}</h3>
+            <p>Price: ₹{{ p.price }}</p>
+            <a href="/add_to_cart/{{ p.id }}">Add to Cart</a>
+        </div>
+        {% endfor %}
+    </div>
+    <a href="/cart" class="cart-link">View Cart</a>
+</body>
+</html>
